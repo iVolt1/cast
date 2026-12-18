@@ -2,31 +2,7 @@
   {
     "name": "main branch",
     "branch": "main",
-    "path": "main",
-    "castId": "FAB7FE2B"
-  },
-  {
-    "name": "beta branch",
-    "branch": "beta",
-    "path": "beta",
-    "castId": "7D69F439"
-  },
-  {
-    "name": "ma-2.8 branch",
-    "branch": "ma-2.8",
-    "path": "ma-2.8",
-    "castId": "938CBF87"
-  },
-  {
-    "name": "ma-2.9 branch",
-    "branch": "ma-2.9",
-    "path": "ma-2.9",
-    "castId": "DD107DDB"
-  },
-  {
-    "name": "ma-2.11 branch",
-    "branch": "ma-2.11",
     "path": ".",
-    "castId": "938CBF87"
+    "castId": "FAB7FE2B"
   }
 ]
